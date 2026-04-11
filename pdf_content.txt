@@ -1,0 +1,1120 @@
+Investments
+Asset Allocation & 
+Portfolio Theory
+Andreas Neuhierl
+1
+Andreas Neuhierl —Investments — Purdue
+We aim to understand...
+❖Risk
+❖(Most) investors are risk averse
+❖for the same level of risk, investors prefer a security with higher expected return
+❖for the same level of expected return, investors prefer a security with lower risk
+❖Expected return
+❖compensation for bearing risk
+❖Expected return and risk typically co-move (more risk —> higher expected return)
+❖How do we trade off risk and return?
+❖How do we measure risk and return?
+❖How do we build portfolios with attractive risk and return properties?
+2
+Andreas Neuhierl —Investments — Purdue
+Measuring Risk and Return
+❖Professional forecasts
+❖market analysts, survey of professional forecasters
+❖Fundamental Analysis
+❖economic analysis
+❖discounted cash ﬂow models
+❖relative valuation (e.g. multiples)
+❖Analyze data
+❖use statistical methods
+❖estimation from past data
+3
+Andreas Neuhierl —Investments — Purdue
+Where to find this in BKM?
+❖Chapter 6 (asset allocation)
+❖Chapter 7 (efﬁcient diversiﬁcation)
+4
+Andreas Neuhierl —Investments — Purdue
+Expected Return
+❖What can happen: states of the world
+❖How likely will that happen: probabilities
+5
+Probability
+Return
+High economic growth
+30%
+21%
+Stable economic growth
+60%
+10%
+Recession
+10%
+-3%
+E[˜r] =
+S
+∑
+s=1
+Prob(˜r = rs) × rs
+E[˜r] = .3 × .21 + .6 × .1 + .1 × −(.03) = 12 %
+Andreas Neuhierl —Investments — Purdue
+Risk
+❖Risk is one word, but not one number
+❖How should we deﬁne and measure risk?
+6
+Andreas Neuhierl —Investments — Purdue
+Risk
+❖Measure risk as the difference between realized 
+outcome and expected outcome
+❖Variance
+❖Standard deviation
+7
+σ2(˜r) = E (˜r −E(˜r))
+2
+σ(˜r) =
+σ2(˜r)
+Andreas Neuhierl —Investments — Purdue
+Variance / Standard Deviation
+❖What can happen: states of the world
+❖How likely will that happen: probabilities
+8
+Probability
+Return
+High economic growth
+30%
+21%
+Stable economic growth
+60%
+10%
+Recession
+10%
+-3%
+σ2(˜r) = E [˜r −E(˜r)]
+2
+σ2(˜r) = .3 × (.21 −.12)2 + .6 × (.1 −.12)2 + .1 × (−.03 −.12)2 = 0.0492
+σ(˜r) =
+σ2(˜r) = 7.01 %
+Andreas Neuhierl —Investments — Purdue
+Measures of Association
+❖Often we are interested how assets behave relative to each other
+❖Do they tend to move in the same (opposite) direction?
+❖How assets move together is key for building portfolios!
+❖Covariance
+❖positive (negative) if assets tend to move together (in 
+opposite directions)
+❖Correlation
+❖similar to covariance, but always between -1 and 1
+9
+σA,B = E [(˜rA −E(˜rA))(˜rB −E(˜rB))]
+ρA,B =
+σA,B
+σAσB
+Andreas Neuhierl —Investments — Purdue
+Covariance / Correlation - Example
+10
+Probability
+Return A
+Return B
+High economic growth
+30%
+21%
+-5%
+Stable economic growth
+60%
+10%
+0%
+Recession
+10%
+-3%
+31%
+σA,B = E [(˜rA −E(˜rA))(˜rB −E(˜rB)]
+E(˜rB) = 1.60 %  and σB = 10.05 %
+σA,B = .3 × [(.21 −.12)(−.05 −.016)] + .6 × [(.10 −.12)(0 −.016)] + .1 × [(−.03 −.12)(.31 −.016)]
+σA,B = −0.006
+ρA,B =
+σA,B
+σA × σB
+=
+−0.006
+.0701 × .1005 = −0.85
+Andreas Neuhierl —Investments — Purdue
+Towards Portfolio Theory...
+❖In portfolio theory, eventually we have to study
+❖portfolio return
+❖expected portfolio return
+❖portfolio risk
+❖We will need some more statistical tools to do that
+❖Build some intuition from simpler cases ﬁrst!
+11
+Andreas Neuhierl —Investments — Purdue
+Theory vs. Data
+❖So far we have computed expectations and (co)-variance with 
+known probabilities
+❖Later we need to estimate these quantities from data
+12
+Theory
+Data
+Andreas Neuhierl —Investments — Purdue
+Attitudes toward Risk
+❖We know how to measure expected return and risk
+❖How do investors use this information to allocate funds?
+❖Consider the following choice
+1. A risk-free asset that pays a guaranteed 3%
+2. A risky asset that either goes up by 50% or stays the same with equal probability
+❖Expected returns
+❖How should an investor decide?
+❖How much to put in 1. vs. 2.?
+❖To answer this questions, we must take a stand on the risk-return trade off
+13
+E[˜r1] = 3 %
+E[˜r2] = .5 × .5 + .5 × 0 = 25 %
+Andreas Neuhierl —Investments — Purdue
+Attitudes toward Risk
+❖Risk premium:
+❖Risk (standard deviation):
+❖Is the premium high enough to justify the level of risk?
+❖Need some systematic way to trade off
+❖Utility functions (preferences)
+14
+E[˜r] −rf = 25% −3 % = 22 %
+σ =
+.5(.5 −.25)2 + .5(0 −.25)2 = 25 %
+Andreas Neuhierl —Investments — Purdue
+Mean Variance Criterion
+❖Compare each of the securities to A
+15
+Andreas Neuhierl —Investments — Purdue
+Utility Functions
+❖Formalize the trade-off between risk and return
+❖We'll work with quadratic utilities
+❖          implies investors are risk averse
+❖Intuitive properties
+❖Utility increases as expected return increases
+❖Utility decreases as risk increases
+❖Utility decreases as the investor becomes more risk averse.
+16
+U(μ, σ) = μ −γσ2
+γ > 0
+μ
+expected return
+σ2
+risk
+γ
+risk aversion
+Andreas Neuhierl —Investments — Purdue
+Utilities of Investing - 
+❖Utility from investing in (A)
+❖Utility from investing in (B)
+❖In this case we would prefer (B) over (A)
+❖How about mixing (A) and (B)
+❖“Classic” 50% - 50% mix:
+❖Mixing seems like a good idea… explore more systematically!!
+17
+γ = 3
+U(μ, σ) = 0.03 −3 × 0 = 0.03
+U(μ, σ) = 0.25 −3 × .252 = 0.0625
+U(μ, σ) = .5 × .25 + .5 × .03 −3(.52 × .252) = 0.093125
+Andreas Neuhierl —Investments — Purdue
+Finding the Right Mix
+❖Trial and error…
+18
+❖Many portfolio with 
+higher utility than (A) or 
+(B)
+❖Can we ﬁnd the best 
+portfolio?
+Andreas Neuhierl —Investments — Purdue
+Asset Allocation Roadmap
+❖Three stage process
+❖Inputs
+❖Investment opportunity set
+❖Optimal portfolio
+❖Cases
+❖One risky asset, one riskless asset
+❖Two risky assets
+❖Multiple risky assets
+❖Minimum variance portfolio
+❖Tangency portfolio
+19
+Andreas Neuhierl —Investments — Purdue
+Basic Asset Allocation Problem (I)
+❖Split money between riskless asset (e.g. T-Bills) and 
+risky asset (e.g. S&P 500)
+❖Evaluate your investment opportunities
+❖T-Bill will give you 5.5% for sure
+❖S&P is current at 4,800 could go to
+❖5558.4 points with probability 0.7 (15.8% return)
+❖4296 points with probability 0.3 (-10.5% return)
+20
+Andreas Neuhierl —Investments — Purdue
+Basic Asset Allocation Problem (I)
+21
+Investment Opportunities
+Asset
+Expected Return
+Standard Deviation
+T-Bill
+5.5%
+0%
+S&P 500 Index
+7.9%
+12.1%
+E [˜rmkt] = 0.7(0.158) + 0.3(−0.105) = 7.91 %
+σmkt =
+0.7(0.158 −0.0791)2 + 0.3(−0.105 −0.0791)2 =
+0.0145 = 12.1 %
+Andreas Neuhierl —Investments — Purdue
+Basic Asset Allocation Problem (II)
+❖Question: How should we allocate between T-Bills and the S&P 500?
+❖Use utility function:
+❖Let 
+22
+U(μ, σ) = μ −γσ2
+γ = 2
+Utility Computations with U(µ, σ) = µ −γσ2
+Investment
+Utility
+T-Bills
+0.055 −2 ⇥(0)2
+=
+0.055
+S&P 500 Index
+0.0791 −2 ⇥(0.121)2
+=
+0.0498
+❖Put all our money in T-Bill?
+❖Choose w% in index and (1-w)% in T-Bill optimally (highest utility)
+Andreas Neuhierl —Investments — Purdue
+Portfolio Return (I)
+❖Consider putting w% in the S&P 500 and the, 1-w% in 
+T-Bills
+❖The portfolio return is a weighted average of the two 
+returns
+❖Works more generally, i.e. with more assets…
+23
+˜rp = w˜rmkt + (1 −w)rf
+˜rp = w1˜r1 + w2˜r2 + (1 −w1 −w2)˜r3
+Andreas Neuhierl —Investments — Purdue
+Portfolio Return (II)
+❖Portfolio return
+❖Expected portfolio return
+❖Portfolio variance
+❖Portfolio variance is more complicated with many risky assets
+❖Need to worry about covariances between the assets (later)
+❖One risky — one riskless is nice and easy
+24
+˜rp = w˜rmkt + (1 −w)rf
+E[˜rp] = wE[˜rmkt] + (1 −w)rf
+var(˜rp) = var(w˜rmkt + (1 −w)rf) = var(w˜rmkt) = w2σ2
+mkt
+Andreas Neuhierl —Investments — Purdue
+Basic Asset Allocation Problem (III)
+❖Consider a 60-40 strategy
+❖Utility of the 60-40 strategy
+❖Utility from only T-Bills was 0.055
+❖Again the mix works better
+❖We prefer it over both all-T-Bills and all-S&P 500
+25
+E[˜rp] = wE[˜rmkt] + (1 −w)rf = 0.6(0.0791) + 0.4(0.055) = 7.0 %
+σ(˜rp) =
+w2σ2
+mkt =
+(0.6)2(0.121)2 = 7.26 %
+U(μ, σ) = U(0.07,0.0726) = 0.07 −2 × (0.0726)2 = 0.0595
+Andreas Neuhierl —Investments — Purdue
+Basic Asset Allocation Problem (IV)
+❖Main Goal of Asset Allocation
+❖Find the optimal portfolio:
+❖Pick w to maximize utility
+❖Call this the optimal portfolio weights
+❖Solve for the optimal portfolio analytically
+❖Maximize utility
+26
+max
+w {U(μ, σ)} = max
+w
+wE[˜rmkt] + (1 −w)rf
+Expected Return
+−
+γ (w2σ2
+mkt)
+Penalty for Risk
+Andreas Neuhierl —Investments — Purdue
+Basic Asset Allocation Problem (V)
+❖Solve this problem, by taking the derivative with respect to w 
+and set it equal to zero
+❖Re-arrange to get optimal portfolio from this condition
+❖In our example
+❖Invest 41% in S&P 500 and 59% (the rest) in T-Bills is best for us
+27
+E[˜rmkt] −rf −2γwσ2
+mkt = 0
+w* =
+E(˜rmkt) −rf
+2γσ2mkt
+w* =
+E[˜rmkt] −rf
+2γσ2mkt
+= 0.0791 −0.055
+2 × 2 × (0.121)2 = 0.41
+(γ = 2)
+Andreas Neuhierl —Investments — Purdue
+Basic Asset Allocation Problem (VI)
+❖Consider the optimal-weight formula
+❖Keeping everything else ﬁxed
+❖Invest more in stocks if the risk premium increases
+❖Invest less in stocks if they become riskier
+❖Invest less in stocks if you become more risk averse
+❖Re-do the example with 
+❖More risk averse investor wants to take less risk
+❖
+28
+w* =
+E[˜rmkt] −rf
+2γσ2mkt
+E[˜rmkt] −rf
+σmkt ↑
+γ ↑
+w* = 21 %
+γ = 4
+Andreas Neuhierl —Investments
+A Note on Risk Aversion
+❖Investment advisors often try to elicit risk aversion using a 
+questionnaire, e.g.
+❖https://personal.vanguard.com/us/FundsInvQuestionnaire
+❖Researchers have also run laboratory experiments
+❖Barber, Brad; Odean, Terrance (2001). "The Internet and the 
+Investor". Journal of Economic Perspectives. 15 (1): 41–54. 
+❖Battalio, R. C.; Kagel, J. H.; Jiranyakul, K (1990). "Testing 
+between alternative models of choice under uncertainty: Some 
+initial results". Journal of risk and uncertainty. 3 (1): 25–50
+29
+(γ)
+Andreas Neuhierl —Investments — Purdue
+Three-Stage Analysis (I)
+❖What are the steps we take when constructing the 
+optimal portfolio?
+❖Step One: Inputs
+❖Make forecasts for the basic securities you have to 
+choose from
+❖S&P 500’s expected return and standard deviation
+❖This step is very difﬁcult in practice
+30
+Andreas Neuhierl —Investments — Purdue
+Three-Stage Analysis (II)
+❖Step Two: Investment Opportunity Set
+❖Figure out what’s feasible, all risk-return 
+combinations
+❖For one risky asset and one riskless asset this is a 
+straight line
+❖This line is called Capital Allocation Line (CAL)
+❖All possible risk-return combinations are on the CAL
+31
+Andreas Neuhierl —Investments — Purdue
+Three-Stage Analysis (II): Step Two Continued
+32
+❖Between riskless and any risky asset the investment opportunity set is always a 
+straight line
+❖Investment opportunity set will have a different shape with multiple risk asset
+Andreas Neuhierl —Investments — Purdue
+Three-Stage Analysis (III)
+❖Step Three: Find the Optimal Portfolio
+❖Possible approaches
+❖Trial and error (compute utility for each feasible 
+portfolio and choose the one with highest score)
+❖Use a computer to search for best strategy
+❖Solve maximization problem analytically
+33
+Andreas Neuhierl —Investments — Purdue
+Moving from Two Assets to N Assets
+❖So far we studied a simple case
+❖One risky asset (S&P 500) and the riskless asset (T-Bills)
+❖We want to study a more realistic problem
+❖How do we ﬁnd the optimal portfolio when we have access to N 
+different assets, such as the riskless asset and N-1 stocks?
+❖We need some new tools to study this portfolio
+❖Surprisingly, we’ll ﬁnd that
+❖The Capital Allocation Line (CAL) still exists and
+❖All investors pick a portfolio on the CAL
+34
+Andreas Neuhierl —Investments — Purdue
+Some Portfolio Math
+❖Goal: Find the best portfolio for us
+❖To study the N asset case, we need to understand the statistics used to 
+describe the problem
+❖Before moving forward with the portfolio choice problem:
+❖Expected portfolio returns
+❖Portfolio variance
+❖Covariances are coming back
+❖Minimum Variance Portfolio (MVP)
+❖Tangency Portfolio
+35
+Andreas Neuhierl —Investments — Purdue
+Expected Portfolio Return
+❖Suppose we can invest in N assets
+❖The returns are 
+❖The portfolio weights are
+❖These portfolio weights sum up to one:
+❖The portfolio return is
+❖Expected portfolio return is
+❖Expected return of a portfolio is the weighted average of individual assets’ expected return
+36
+˜r1, ˜r2, …, ˜rN
+w1, w2, . . . , wN
+w1 + ⋯+ wN = 1
+˜rp = w1˜r1 + w2˜r2 + ⋯+ wN˜rN
+E(˜rp) = w1E(˜r1) + w2E(˜r2) + ⋯+ wNE(˜rN)
+Andreas Neuhierl —Investments — Purdue
+Portfolio Variance (I)
+❖Consider a portfolio of two stocks
+❖Portfolio return is a weighted average of the individual 
+stock returns
+❖From statistics
+❖We would only have the ﬁrst two terms if the stocks 
+moved independently of each other
+❖Covariance term accounts for the co-movement in returns
+37
+˜rp = w1˜r1 + w2˜r2
+var(˜rp) = var(w1˜r1 + w2˜r2) = w2
+1σ2
+1 + w2
+2σ2
+2 + 2w1w2σ1,2
+Andreas Neuhierl —Investments — Purdue
+Portfolio Variance (II) - Example
+❖Stock 1 has a standard deviation of returns of 30% and stock 2 has a standard 
+deviation of return of 20%.  The covariance between the stocks is 0.0002.
+❖What is the variance of an equal-weighted portfolio?
+❖Answer:
+❖The weights are equal
+❖The variance is then
+❖The standard deviation is
+38
+w1 = w2 = 0.5
+var(˜rp) = w2
+1σ2
+1 + w2
+2σ2
+2 + 2w1w2σ1,2
+= (0.5)2(0.3)2 + (0.5)2(0.2)2 + 2(0.5)(0.5)(0.0002)
+= 0.0326
+σp =
+0.0326 = 18.1 %
+Andreas Neuhierl —Investments — Purdue
+Portfolio Variance (III)
+❖We can rewrite the covariance using the deﬁnition of the 
+correlation
+❖We can thus rewrite the two-stock portfolio variance as
+39
+ρ1,2 =
+σ1,2
+σ1σ2
+⇒
+σ1,2 = ρ1,2σ1σ2
+var(˜rp) = w2
+1σ2
+1 + w2
+2σ2
+2 + 2w1w2σ1,2
+= w2
+1σ2
+1 + w2
+2σ2
+2 + 2w1w2ρ1,2σ1σ2
+Andreas Neuhierl —Investments — Purdue
+Diversification (I)
+❖Study diversiﬁcation using
+❖Consider an equal-weighted portfolio, both variances are 0.04. Look 
+at the portfolio variance as the correlation changes! 
+❖Important lesson
+❖Unless the two stocks are perfectly positively correlated, the 
+portfolio variance is always strictly lower than 0.04
+❖We get diversiﬁcation beneﬁts
+40
+var(˜rp) = w2
+1σ2
+1 + w2
+2σ2
+2 + 2w1w2ρ1,2σ1σ2
+var(˜rp) = w2
+1σ2
+1 + w2
+2σ2
+2 + 2w1w2ρ1,2σ1σ2
+= (0.5)2(0.04) + (0.5)2(0.04) + 2(0.5)(0.5)ρ1,2
+0.04
+0.04
+= 0.02 + 0.02ρ1,2
+Andreas Neuhierl —Investments — Purdue
+Diversification (II)
+41
+https://aneuhierl.github.io/investments/two_assets.html
+Andreas Neuhierl —Investments
+Indifference Curves
+42
+❖We can use utility to deﬁne the various investment choices 
+(combinations of risk and return) that would provide the investor 
+with the same level of utility.
+❖Example: What combinations of risk and return would provide a 
+utility level of 0.05 for an investor with risk aversion of one? (γ = 1)
+0.05
+0.0000
+U = .05 – 02 = .05
+0.10
+0.2263
+U = .10 - .22632 = .05
+0.15
+0.3163
+U = .15 - .31632 = .05
+0.20
+0.3873
+U = .20 - .38732 = .05
+σ
+E[˜r]
+U(μ, σ) = μ −σ2
+Andreas Neuhierl —Investments
+Indifference Curves
+❖Indifference curves are a graphical representation of the risk-
+return combinations that provide the same level of utility. For 
+our example with U=.05 and           this gives
+43
+(γ = 1)
+0
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+E[˜r]
+σ
+Andreas Neuhierl —Investments
+Optimal Portfolio - Graphical  Solution
+44
+CAL
+Indifference Curves
+P
+w* = Optimal Portfolio Choice
+rf
+E[˜r]
+σ
+❖Often solve “Step 3” graphically for intuition
+Andreas Neuhierl —Investments
+Two Risky Assets (no riskless)
+❖Expected Portfolio Return
+❖Portfolio Variance (risk)
+❖Construct investment opportunity set by changing portfolio 
+weights
+❖Find optimal portfolio
+❖Find minimum variance portfolio
+45
+var(˜rp) = w2
+1σ2
+1 + w2
+2σ2
+2 + 2w1w2σ1,2
+= w2
+1σ2
+1 + w2
+2σ2
+2 + 2w1w2ρ1,2σ1σ2
+E[˜rp] = w1E[˜r1] + w2E[˜r2]
+Andreas Neuhierl —Investments
+Investment Opportunity Set
+❖Consider the case of perfect positive correlation
+46
+-0.5
+20.0%
+23.5%
+0.0
+16%
+20%
+0.5
+12%
+16.5%
+1.0
+8%
+13%
+1.5
+4%
+9.5%
+w1
+E[˜rp]
+σp
+0.0%
+5.0%
+10.0%
+15.0%
+20.0%
+25.0%
+0.0%
+5.0%
+10.0%
+15.0%
+20.0%
+25.0%
+30.0%
+B
+A
+E[˜r]
+σ
+ρ1,2 = 1
+Andreas Neuhierl —Investments
+Investment Opportunity Set
+❖Consider the case of perfect negative correlation
+47
+-0.5
+20.0%
+36.5%
+0.0
+16%
+20%
+0.5
+12%
+3.5%
+0.6061
+11.15%
+0%
+1.0
+8%
+13%
+w1
+E[˜rp]
+σp
+E[˜r]
+σ
+ρ1,2 = −1
+0.0%
+5.0%
+10.0%
+15.0%
+20.0%
+25.0%
+0.0%
+5.0%
+10.0%
+15.0%
+20.0%
+25.0%
+30.0%
+B
+A
+Andreas Neuhierl —Investments
+Investment Opportunity Set
+❖Consider the case of correlation
+48
+-0.5
+20.0%
+30.7%
+0.0
+16%
+20%
+0.5
+12%
+11.9%
+0.703
+10.9%
+10.38%
+1.0
+8%
+13%
+w1
+E[˜rp]
+σp
+E[˜r]
+σ
+ρ1,2 = 0
+0.0%
+5.0%
+10.0%
+15.0%
+20.0%
+25.0%
+0.0%
+5.0%
+10.0%
+15.0%
+20.0%
+25.0%
+30.0%
+A
+B
+Andreas Neuhierl —Investments
+Minimum Variance Portfolio
+❖The Minimum Variance Portfolio (MVP) is the portfolio of 
+risky assets that gives the lowest possible risk.
+49
+0.0%
+5.0%
+10.0%
+15.0%
+20.0%
+25.0%
+0.0%
+5.0%
+10.0%
+15.0%
+20.0%
+25.0%
+30.0%
+A
+B
+U=1
+U=-1
+U=0
+E[˜r]
+σ
+Andreas Neuhierl —Investments
+Minimum Variance Portfolio
+❖We ﬁnd the minimum variance portfolio by minimizing 
+portfolio variance
+❖Take the derivative with respect to w and set to zero
+❖Solve for w
+50
+min
+w [w2σ2
+1 + (1 −w)2σ2
+2 + 2w(1 −w)σ1,2]
+2wσ2
+1 + 2wσ2
+2 −2σ2
+2 + 2σ1,2 −4wσ1,2 = 0
+wMVP =
+σ2
+2 −σ1,2
+σ21 + σ22 −2σ1,2
+Andreas Neuhierl —Investments
+Multiple Risky Assets
+❖General formula for expected return and variance
+❖Portfolio variance expanded
+❖For N=3
+51
+E[˜rp] =
+N
+∑
+i=1
+wiE[˜ri]
+var(˜rp) =
+N
+∑
+i=1
+N
+∑
+j=1
+wiwjσi,j
+var(˜rp) = w2
+1σ2
+1 + w2
+2σ2
+2 + ⋯+ w2
+Nσ2
+N + 2w1w2σ1,2 + 2w1w3σ1,3 + ⋯+ 2wN−1wNσN−1,N
+var(˜rp) = w2
+1σ2
+1 + w2
+2σ2
+2 + w2
+3σ2
+3 + 2w1w2σ1,2 + 2w1w3σ1,3 + 2w2w3σ2,3
+Andreas Neuhierl —Investments
+Minimum Variance Portfolio (N>2)
+❖We can derive this heuristically (i.e. without calculus)
+❖Consider a portfolio with N assets
+❖Question: What is the covariance between this portfolio and 
+asset j?
+❖
+❖Note: This says that an assets covariance against a portfolio is a 
+weighted average these covariances
+cov(˜rp, ˜rj)
+=
+cov(w1˜r1 + w2˜r2 + · · · + wN ˜rN, ˜rj)
+=
+w1cov(˜r1, ˜rj) + w2cov(˜r2, ˜rj) + · · · + wNcov(˜rN, ˜rj)
+=
+w1σ1,j + w2σ2,j + · · · + wjσ2
+j + · · · + wNσN,j
+52
+Andreas Neuhierl —Investments
+Covariances as Marginal Variances
+❖Question: What happens to the variance of a portfolio if 
+we tilt it a little towards asset j?
+❖Result: Covariances as Marginal Variances
+❖For small changes in portfolio weights, a stock’s covariance 
+with the portfolio is the only relevant inﬂuences on the 
+portfolios variance.
+❖If 
+❖If 
+cov( ˜rp, ˜rj) > 0   tilt   var(˜rp) ↑
+cov( ˜rp, ˜rj) < 0   tilt   var(˜rp) ↓
+53
+Andreas Neuhierl —Investments
+MVP Solution for N>2
+❖Tilt portfolio in all possible directions until you cannot lower the portfolio 
+variance
+❖At this point the every stock’s covariance with the portfolio is the same
+❖
+❖This gives rise to a system of (linear) equations
+❖What about C? Choose C=1.
+❖Problem: Weights obtained this way need not sum to one, 
+❖Solution: Deﬁne new weights, 
+; they sum to one!
+σj,p = cov(˜rj, ˜rp) = C
+for all j
+and some C
+N
+∑
+i=1
+̂wi ≠1
+wMPV
+i
+=
+̂wi
+∑N
+i=1 ̂wi
+54
+Andreas Neuhierl —Investments
+MVP Solution for N>2 (calculus version)
+❖Expected returns: 
+❖Covariance matrix: 
+❖
+❖
+❖Take derivative set equal to zero and obtain:
+❖
+E[˜r] = μ
+E[(˜r −μ)(˜r −μ)′ ] = Σ
+min
+w w′ Σw
+subject to
+w′ 1 = 1
+ℒ= w′ Σw −λ(w′ 1 −1)
+wMVP = Σ−11
+1′Σ−11
+55
+Andreas Neuhierl —Investments
+Investment Opportunity Set
+❖Investment opportunity set now becomes an area
+❖Any point within the area is attainable
+56
+V
+Minimum Variance Portfolio
+E[˜r]
+The MVP has the lowest 
+variance (also standard 
+deviation) out of all risky 
+portfolios.
+Andreas Neuhierl —Investments
+Investment Opportunity Set
+❖If investors use the mean-variance criterion, they will only select from the 
+“northwest” corner of the graph.  These portfolios have the highest possible 
+returns at any given level of risk.
+57
+V
+A
+B
+Efficient Frontier
+E[˜r]
+Portfolio A dominates portfolio B 
+because it has a higher return at the 
+same level of risk. If portfolio A offers 
+the highest expected return at this level 
+of risk, it would be referred to as an 
+Efﬁcient Portfolio. The set of all efﬁcient 
+portfolios is referred to as the Efﬁcient 
+Frontier.
+Andreas Neuhierl —Investments
+Optimal Portfolio of Risky Assets
+❖As usual depends on preferences (utility)
+58
+P
+*
+σ
+E[˜r]
+Andreas Neuhierl —Investments
+Mutual Fund Separation Theorem
+❖We know the general shape of the investment opportunity set, but how can we ﬁnd it?
+❖We have a convenient theorem - a mutual fund separation theorem - that tells us the 
+answer:
+❖Mutual Fund Separation Theorem
+❖All mean-variance efﬁcient portfolios are combinations of any two mean-variance efﬁcient 
+portfolios.
+❖If we can ﬁnd any two frontier portfolios, we can generate ALL other efﬁcient 
+portfolios by mixing these two portfolios
+❖Two important efﬁcient portfolios
+❖Minimum variance portfolio (done)
+❖Tangency portfolio (shortly)
+59
+Andreas Neuhierl —Investments
+Multiple Risky Assets and Riskless Asset
+❖If we combine the riskless asset with, say, the mv portfolio, we get some new, 
+interesting portfolios
+❖but we can do better
+❖We should increase the slope of the line that connects the riskless asset to a 
+risky portfolio as much as we can
+❖steeper line —> better portfolios
+❖steepest line —> tangency portfolio
+❖Mutual fund separation theorem applies again
+❖Riskless asset
+❖Tangency portfolio
+60
+Andreas Neuhierl —Investments
+Tangency Portfolio
+❖Finding the steepest line…
+61
+Optimal Tangency 
+Portfolio
+P *
+CAL
+CAL
+CAL
+CAL
+σ
+E[˜r]
+rf
+Andreas Neuhierl —Investments
+Slope of the CAL
+❖The CAL passes through the points 
+❖Hence, the slope of the CAL is
+❖This is called the Sharpe Ratio
+❖Since the CAL is the steepest line, it has the highest 
+Sharpe Ratio
+❖For multiple risky and one riskless, the CAL is the 
+efﬁcient frontier
+62
+(0,rf)
+and
+(σ(˜rT), E[˜rT])
+Slope CAL =
+E[˜rT] −rf
+σ(˜rT)
+Andreas Neuhierl —Investments
+Finding the Tangency Portfolio
+❖For N>2 this requires some more math
+❖For N=2 (two risky assets), we have the following formula
+❖Use computer to solve for the tangency portfolio
+❖Could set up a system of linear equations and solve
+63
+w*1 =
+(E(˜r1) −rf)σ2
+2 −(E(˜r2) −rf)σ1,2
+(E(˜r1) −rf)σ22 + (E(˜r2) −rf)σ21 −(E(˜r1) + E(˜r2) −2rf)σ1,2
+Andreas Neuhierl —Investments
+Finding the Tangency Portfolio (N>2, heuristic)
+❖Similar heuristic to minimum variance portfolio
+❖What happens to the Sharpe ratio of a portfolio if we title a little toward asset j?
+❖
+❖Do a tilting exercise again until all marginal Sharpe ratios are equalized.
+❖
+❖Same trick as before 
+❖This is called a “tangency condition”. We’ll use it later.
+Marginal Sharpe Ratio(j) =
+E[˜rj] −rf
+σj,p
+E[˜r1] −rf
+σ1,p
+=
+E[˜r2] −rf
+σ2,p
+= . . . =
+E[˜rN] −rf
+σN,p
+E[˜rj] −rf
+σj,p
+= C
+for all j some C
+64
+Andreas Neuhierl —Investments
+Tangency Portfolio (N>2, calculus version)
+❖
+❖
+❖
+❖
+❖Very, very tedious algebra…
+❖
+max
+w
+w′ μ −rf
+(w′ Σw)1/2
+subject to
+w′ 1 = 1
+ℒ=
+w′ μ −rf
+(w′ Σw)1/2 + λ(w′ 1 −1)
+∂ℒ
+∂w = μ(w′ Σw)−1/2 −(w′ μ −rf)(w′ Σw)−3/2Σw + λ1 = 0
+∂ℒ
+∂λ = w′ 1 −1 = 0
+w* =
+Σ−1(μ −1rf)
+1′ Σ−1(μ −1rf)
+65
+Andreas Neuhierl —Investments
+Putting it all together…
+❖Find the inputs
+❖Trace out the investment 
+opportunity set 
+❖mutual fund separation 
+theorem
+❖Choose the optimal portfolio
+❖preferences, utility 
+function
+66
+Andreas Neuhierl —Investments
+Example - CAL (I)
+67
+Data Source: “Asset Allocation with Hedged and Unhedged Foreign Stocks and Bonds” 
+by Philippe Jorion, Journal of Portfolio Management, 16, 1989.
+Efficient Frontier Using U.S. Securities
+0.00%
+5.00%
+10.00%
+15.00%
+20.00%
+25.00%
+0.00%
+5.00%
+10.00%
+15.00%
+20.00%
+25.00%
+30.00%
+Standard Deviation
+Return
+U.S. Treasury Bills
+U.S. Bonds
+Foreign Bonds
+U.S. Stocks
+Foreign Stocks
+CAL, domestic
+Andreas Neuhierl —Investments
+Example - CAL (II)
+68
+Data Source: “Asset Allocation with Hedged and Unhedged Foreign Stocks and Bonds” 
+by Philippe Jorion, Journal of Portfolio Management, 16, 1989.
+World Efficient Frontier
+0.00%
+5.00%
+10.00%
+15.00%
+20.00%
+25.00%
+0.00%
+5.00%
+10.00%
+15.00%
+20.00%
+25.00%
+30.00%
+Standard Deviation
+Return
+U.S. Treasury Bills
+U.S. Bonds
+Foreign Bonds
+U.S. Stocks
+Foreign Stocks
+CAL, domestic
+CAL, global
