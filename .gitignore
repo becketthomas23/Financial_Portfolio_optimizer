@@ -1,5 +1,36 @@
-.venv/
-__pycache__/
-.env
+# ── Secrets & credentials ─────────────────────────────────────────────────────
 secrets.json
+.env
 .streamlit/secrets.toml
+
+# ── Python virtual environments ───────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Python bytecode & cache ───────────────────────────────────────────────────
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# ── Build / packaging artifacts ───────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+*.whl
+
+# ── Streamlit config ──────────────────────────────────────────────────────────
+.streamlit/
+
+# ── Dev / scratch files ───────────────────────────────────────────────────────
+pdf_content.txt
+
+# ── OS artifacts ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini

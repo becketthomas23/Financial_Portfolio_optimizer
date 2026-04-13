@@ -231,12 +231,12 @@ def score_ring(score: float, label: str = "Diversification Score"):
 
 
 def app_header():
-    """Top-of-page brand header."""
+    """Top-of-page brand header with persistent disclaimer ribbon."""
     st.markdown("""
     <div style="background: linear-gradient(135deg, #0a0f1e 0%, #111827 50%, #0a0f1e 100%);
-                padding: 28px 32px 20px;
+                padding: 28px 32px 16px;
                 border-bottom: 1px solid rgba(245,158,11,0.2);
-                margin: -1rem -1rem 2rem -1rem;">
+                margin: -1rem -1rem 0 -1rem;">
         <div style="display:flex; align-items:center; gap:16px;">
             <div style="font-size:2.8rem;">💎</div>
             <div>
@@ -249,5 +249,18 @@ def app_header():
                 </div>
             </div>
         </div>
+    </div>
+    <div style="background: rgba(245,158,11,0.07);
+                border-bottom: 1px solid rgba(245,158,11,0.15);
+                padding: 8px 32px;
+                margin: 0 -1rem 2rem -1rem;
+                display: flex; align-items: center; gap: 10px;">
+        <span style="font-size:0.78rem; color:#6b7280; line-height:1.5;">
+            ⚠️ <strong style="color:#9ca3af;">Educational Use Only.</strong>
+            This tool is for informational and educational purposes only.
+            Nothing presented here constitutes financial advice, a solicitation, or a recommendation to buy or sell any security.
+            All models rely on assumptions and historical data that may not reflect future results.
+            Always consult a licensed financial professional before making investment decisions.
+        </span>
     </div>
     """, unsafe_allow_html=True)

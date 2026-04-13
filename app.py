@@ -17,21 +17,42 @@ import os
 # --- Direct Run Bootstrapper ---
 if __name__ == "__main__":
     # Check if we are already inside a Streamlit process
+    _inside_streamlit = False
     try:
-        from streamlit.runtime import exists as st_exists
-        if not st_exists():
-            raise ImportError # Trigger the launch logic
+        from streamlit.runtime import exists as _st_exists
+        _inside_streamlit = _st_exists()
     except ImportError:
-        # 1. Ensure dependencies are synced (Optional sync like run.bat)
-        print("Checking/Updating dependencies...")
-        subprocess.run([sys.executable, "-m", "pip", "install", "-r", "requirements.txt", "-q"])
-        
-        # 2. Re-launch the script using Streamlit
-        print("Launching Generational Wealth Portfolio Builder UI...")
-        # This replaces the current process with the Streamlit process
-        subprocess.run([sys.executable, "-m", "streamlit", "run", sys.argv[0]])
+        pass
+
+    if not _inside_streamlit:
+        import shutil
+
+        # 1. Notify new users to set up their secrets file
+        if not os.path.exists("secrets.json"):
+            if os.path.exists("secrets.json.example"):
+                print("\n⚠️  No secrets.json found.")
+                print("   Copy secrets.json.example → secrets.json and fill in your API key.")
+                print("   The app will still launch — AI features will be disabled until configured.\n")
+
+        # 2. Install / sync dependencies
+        print("📦 Checking / updating dependencies...")
+        result = subprocess.run(
+            [sys.executable, "-m", "pip", "install", "-r", "requirements.txt", "-q"],
+            capture_output=True, text=True
+        )
+        if result.returncode != 0:
+            print("❌  Dependency installation failed. See error below:")
+            print(result.stderr)
+            sys.exit(1)
+
+        # 3. Launch Streamlit — forward any extra CLI arguments (e.g. --server.port)
+        print("🚀 Launching Generational Wealth Portfolio Builder...")
+        extra_args = sys.argv[1:]  # pass-through any user-supplied flags
+        subprocess.run(
+            [sys.executable, "-m", "streamlit", "run", sys.argv[0]] + extra_args
+        )
         sys.exit()
-# -------------------------------
+# ------------------------------
 
 import streamlit as st
 import pandas as pd
@@ -121,9 +142,9 @@ loaded_secrets = load_secrets()
 if "llm_api_key" not in st.session_state:
     st.session_state.llm_api_key = loaded_secrets.get("llm_api_key", "")
 if "llm_base_url" not in st.session_state:
-    st.session_state.llm_base_url = loaded_secrets.get("llm_base_url", "https://genai.rcac.purdue.edu/v1")
+    st.session_state.llm_base_url = loaded_secrets.get("llm_base_url", "")
 if "llm_model" not in st.session_state:
-    st.session_state.llm_model = loaded_secrets.get("llm_model", "llama4:latest")
+    st.session_state.llm_model = loaded_secrets.get("llm_model", "")
 if "dcf_results_cache" not in st.session_state:
     st.session_state.dcf_results_cache: dict = {}
 
@@ -1806,12 +1827,13 @@ with tab4:
 with tab5:
     page_header("API Settings", "Securely configure external AI connectors.")
     
-    st.markdown("### Llama 4 Configuration")
+    st.markdown("### AI Provider Configuration")
     st.info("API settings are saved securely to a local `secrets.json` file on your machine. This file is explicitly blocked from GitHub synchronization by the `.gitignore` policy, ensuring your keys stay completely private.")
-    
-    new_base = st.text_input("Base URL", value=st.session_state.llm_base_url)
-    new_model = st.text_input("Model Target", value=st.session_state.llm_model)
-    new_key = st.text_input("API Key", type="password", value=st.session_state.llm_api_key)
+    st.markdown("Works with any **OpenAI-compatible** endpoint — e.g., OpenAI, Groq, Ollama, or a self-hosted model.")
+
+    new_base = st.text_input("Base URL", value=st.session_state.llm_base_url, placeholder="https://your-endpoint/v1")
+    new_model = st.text_input("Model Name", value=st.session_state.llm_model, placeholder="e.g. gpt-4o, llama3, mistral")
+    new_key = st.text_input("API Key", type="password", value=st.session_state.llm_api_key, placeholder="sk-...")
     
     if st.button("💾 Save Credentials Securely", type="primary"):
         st.session_state.llm_base_url = new_base

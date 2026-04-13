@@ -1,8 +1,8 @@
 """
 models/ai_analyst.py
 --------------------
-Handles connections to OpenAI-compatible endpoints (like Purdue GenAI)
-to parse massive documents using LLMs.
+Handles connections to any OpenAI-compatible REST endpoint
+to parse large documents using LLMs.
 """
 
 from openai import OpenAI
